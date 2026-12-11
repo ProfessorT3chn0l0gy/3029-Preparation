@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Student sign-in · 3029 Study Arena</title>
+  <link rel="stylesheet" href="portal.css">
+  <script defer src="authorize.js"></script>
+</head>
+<body>
+  <header class="bar"><span class="brand"><small>EET 127</small>Electrical Occupations</span></header>
+  <main>
+    <form id="authorize" class="compact panel" method="post">
+      <h1>Student sign-in</h1>
+      <p>Use the number and PIN your instructor assigned. After sign-in, you’ll return to your study workspace.</p>
+      <label>Student number<input name="number" inputmode="numeric" autocomplete="username" pattern="[0-9]{2,16}" required></label>
+      <label>PIN<input type="password" name="pin" autocomplete="current-password" inputmode="numeric" required></label>
+      <button disabled>Sign in</button>
+      <p id="message" class="msg" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

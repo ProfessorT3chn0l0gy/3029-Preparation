@@ -1,0 +1,22 @@
+{
+  "name": "vtl-3029-classroom",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {"enabled": false},
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "run_worker_first": ["/", "/index.html", "/instructor", "/instructor/", "/healthz", "/api/*"]
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "vtl-3029-classroom",
+    "database_id": "YOUR-D1-DATABASE-UUID",
+    "migrations_dir": "migrations"
+  }],
+  "account_id": "YOUR-FREE-CLOUDFLARE-ACCOUNT-ID",
+  "vars": {"CLASSROOM_PAGES_URL": "https://YOUR-ACCOUNT.github.io/nocti-3029/"}
+}
